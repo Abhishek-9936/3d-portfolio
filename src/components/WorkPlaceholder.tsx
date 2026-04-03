@@ -10,25 +10,25 @@ const WorkPlaceholder = ({ index }: Props) => {
   return <FlappyPlaceholder />;
 };
 
-/* ── 1. Splitwise Clone ── */
+/* ── 1. Creator Reel Pack ── */
 const SplitwisePlaceholder = () => {
   const items = [
-    { label: "Team Dinner",  amount: "−₹1,400", pos: false },
-    { label: "Uber Ride",    amount: "+₹800",   pos: true  },
-    { label: "Movie Night",  amount: "−₹600",   pos: false },
-    { label: "Groceries",    amount: "−₹1,200", pos: false },
+    { label: "Hook in first 2 sec", amount: "+18%", pos: true },
+    { label: "Cut dead air", amount: "12 clips", pos: true },
+    { label: "Auto captions added", amount: "100%", pos: true },
+    { label: "Retention drop fixed", amount: "-34%", pos: true },
   ];
   return (
     <div className="wp-card wp-splitwise">
       <div className="wp-header">
         <span>💸</span>
-        <span>Group Balance</span>
+        <span>Reel Performance</span>
       </div>
-      <div className="wp-balance">₹ 4,200</div>
+      <div className="wp-balance">42s Avg Watch</div>
       <div className="wp-users">
-        <div className="wp-avatar">You</div>
+        <div className="wp-avatar">Raw</div>
         <div className="wp-arrow">→</div>
-        <div className="wp-avatar">Group</div>
+        <div className="wp-avatar">Final</div>
       </div>
       <div className="wp-list">
         {items.map((item, i) => (
@@ -49,7 +49,7 @@ const SplitwisePlaceholder = () => {
   );
 };
 
-/* ── 2. Expense Manager ── */
+/* ── 2. YouTube Documentary ── */
 const ExpensePlaceholder = () => {
   const bars: { h: string; delay: string }[] = [
     { h: "55%",  delay: "0s"     },
@@ -59,14 +59,14 @@ const ExpensePlaceholder = () => {
     { h: "61%",  delay: "0.48s"  },
     { h: "74%",  delay: "0.60s"  },
   ];
-  const months = ["Jan", "Feb", "Mar", "Apr", "May", "Jun"];
-  const cats = ["Food", "Transport", "Shopping", "Bills", "Health"];
+  const months = ["Cut1", "Cut2", "Cut3", "Cut4", "Cut5", "Cut6"];
+  const cats = ["Story Arc", "B-roll", "VO", "Color", "Mix"];
 
   return (
     <div className="wp-card wp-expense">
       <div className="wp-header">
         <span>📊</span>
-        <span>Monthly Expenses</span>
+        <span>Edit Timeline Intensity</span>
       </div>
       <div className="wp-chart">
         {bars.map((b, i) => (
@@ -84,9 +84,7 @@ const ExpensePlaceholder = () => {
           </div>
         ))}
       </div>
-      <div className="wp-total">
-        Total: ₹42,680 &nbsp;<span className="wp-pos">↓ 8%</span>
-      </div>
+      <div className="wp-total">Final runtime: 12:34 &nbsp;<span className="wp-pos">Grade locked</span></div>
       <div className="wp-categories">
         {cats.map((c, i) => (
           <div
@@ -102,7 +100,7 @@ const ExpensePlaceholder = () => {
   );
 };
 
-/* ── 3. Flappy Bird ── */
+/* ── 3. Product Ad Sequence ── */
 const FlappyPlaceholder = () => (
   <div className="wp-card wp-flappy">
     {/* Sky background layer */}
@@ -142,9 +140,7 @@ const FlappyPlaceholder = () => (
         </div>
       </div>
 
-      <div className="wp-score">
-        SCORE &nbsp;<span className="wp-score-val">12</span>
-      </div>
+      <div className="wp-score">CUT &nbsp;<span className="wp-score-val">v12</span></div>
       <div className="wp-ground" />
     </div>
   </div>

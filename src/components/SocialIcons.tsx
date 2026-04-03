@@ -1,5 +1,5 @@
 import {
-  FaGithub,
+  FaInstagram,
   FaLinkedinIn,
 } from "react-icons/fa6";
 import "./styles/SocialIcons.css";
@@ -59,16 +59,16 @@ const SocialIcons = () => {
       <div className="social-icons" data-cursor="icons" id="social">
         <span>
           <a
-            href="https://github.com/sinchanghosal2"
+            href="https://www.instagram.com/"
             target="_blank"
             rel="noreferrer"
           >
-            <FaGithub />
+            <FaInstagram />
           </a>
         </span>
         <span>
           <a
-            href="https://www.linkedin.com/in/sinchanghosal"
+            href="https://www.behance.net/"
             target="_blank"
             rel="noreferrer"
           >
@@ -78,11 +78,9 @@ const SocialIcons = () => {
       </div>
       <a
         className="resume-button"
-        href="/Sinchan_Ghosal.pdf"
-        target="_blank"
-        rel="noreferrer"
+        href="/#work"
       >
-        <HoverLinks text="RESUME" />
+        <HoverLinks text="SHOWREEL" />
         <span>
           <TbNotes />
         </span>

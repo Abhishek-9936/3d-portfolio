@@ -5,27 +5,33 @@ import { MdArrowBack, MdArrowForward } from "react-icons/md";
 
 const projects = [
   {
-    title: "Splitwise Clone",
-    category: "Expense Splitting App",
-    tools: "Fintech UX, Data Modeling, Full-stack",
+    title: "Creator Reel Pack",
+    category: "Short-form Retention Edit",
+    tools: "Premiere Pro, Sound Design, Captions",
     image: "/images/splitwise.png",
-    link: "https://github.com/sinchanghosal2",
+    video:
+      "https://res.cloudinary.com/djg8jw0nt/video/upload/f_auto,q_auto/v1775214213/lv_0_20260326145156_cm6tcr.mp4",
+    link: "https://www.behance.net/",
     placeholderIndex: 0,
   },
   {
-    title: "Expense Manager",
-    category: "Personal Finance Tracker",
-    tools: "Analytics UI, CRUD, Charts",
+    title: "YouTube Documentary Cut",
+    category: "Long-form Storytelling",
+    tools: "DaVinci Resolve, Color Grade, B-roll",
     image: "/images/expense.png",
-    link: "https://github.com/sinchanghosal2",
+    video:
+      "https://res.cloudinary.com/djg8jw0nt/video/upload/f_auto,q_auto/v1775214213/lv_0_20260326145156_cm6tcr.mp4",
+    link: "https://vimeo.com/",
     placeholderIndex: 1,
   },
   {
-    title: "Flappy Bird Game",
-    category: "Browser Game",
-    tools: "JavaScript, Game Loop, Animation",
+    title: "Brand Product Ad",
+    category: "Commercial Video",
+    tools: "After Effects, Motion Graphics, Mix",
     image: "/images/flappy.png",
-    link: "https://github.com/sinchanghosal2",
+    video:
+      "https://res.cloudinary.com/djg8jw0nt/video/upload/f_auto,q_auto/v1775214213/lv_0_20260326145156_cm6tcr.mp4",
+    link: "https://www.youtube.com/",
     placeholderIndex: 2,
   },
 ];
@@ -60,7 +66,7 @@ const Work = () => {
     <div className="work-section" id="work">
       <div className="work-container section-container">
         <h2>
-          My <span>Work</span>
+          Featured <span>Edits</span>
         </h2>
 
         <div className="carousel-wrapper">
@@ -112,6 +118,7 @@ const Work = () => {
                       <WorkImage
                         image={project.image}
                         alt={project.title}
+                        video={project.video}
                         link={project.link}
                         placeholderIndex={project.placeholderIndex}
                       />

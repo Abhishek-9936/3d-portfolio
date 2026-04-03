@@ -13,14 +13,14 @@ import {
 
 const textureLoader = new THREE.TextureLoader();
 const imageUrls = [
-  "/images/python.png",
-  "/images/aws.png",
-  "/images/azure.png",
-  "/images/powerbi.png",
-  "/images/databricks.png",
-  "/images/spark.png",
-  "/images/airflow.png",
-  "/images/sql.png",
+  "/images/premiere.png",
+  "/images/after-effects.png",
+  "/images/davinci.png",
+  "/images/final-cut.png",
+  "/images/photoshop.png",
+  "/images/audition.png",
+  "/images/media-encoder.png",
+  "/images/cinema4d.png",
 ];
 const textures = imageUrls.map((url) => textureLoader.load(url));
 
@@ -168,7 +168,7 @@ const TechStack = () => {
 
   return (
     <div className="techstack">
-      <h2> My Techstack</h2>
+      <h2> Editing Toolkit</h2>
 
       <Canvas
         shadows

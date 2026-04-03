@@ -87,21 +87,20 @@ const WhatIDo = () => {
             <div className="what-corner"></div>
 
             <div className="what-content-in">
-              <h3>DATA ENGINEERING</h3>
-              <h4>ETL · Modeling · Governance</h4>
+              <h3>VIDEO EDITING</h3>
+              <h4>Story Cut · Retention Pacing · Audio Sync</h4>
               <p>
-                Design and optimize distributed ETL pipelines, data models, and
-                scalable storage strategies across AWS and Azure for petabyte-scale
-                workloads.
+                Craft fast, clean, story-led edits from raw footage with deliberate
+                pacing, seamless transitions, and rhythm that keeps viewers engaged.
               </p>
               <h5>Skillset & tools</h5>
               <div className="what-content-flex">
-                <div className="what-tags">PySpark &amp; Spark SQL</div>
-                <div className="what-tags">Delta Lake</div>
-                <div className="what-tags">Distributed ETL</div>
-                <div className="what-tags">Data Modeling</div>
-                <div className="what-tags">Airflow</div>
-                <div className="what-tags">CI/CD</div>
+                <div className="what-tags">Adobe Premiere Pro</div>
+                <div className="what-tags">DaVinci Resolve</div>
+                <div className="what-tags">Multicam Editing</div>
+                <div className="what-tags">Sound Cleanup</div>
+                <div className="what-tags">YouTube Long-form</div>
+                <div className="what-tags">Shorts &amp; Reels</div>
               </div>
               <div className="what-arrow"></div>
             </div>
@@ -125,20 +124,20 @@ const WhatIDo = () => {
             </div>
             <div className="what-corner"></div>
             <div className="what-content-in">
-              <h3>ANALYTICS &amp; BI</h3>
-              <h4>Power BI · QuickSight · ML Enablement</h4>
+              <h3>POST PRODUCTION</h3>
+              <h4>Color · Motion Graphics · Delivery</h4>
               <p>
-                Executive dashboards, KPI frameworks, and ML-ready feature pipelines
-                that move teams from raw signals to confident decisions.
+                Polish every frame with color grading, branded motion graphics, captions,
+                and platform-optimized exports ready for publication.
               </p>
               <h5>Skillset & tools</h5>
               <div className="what-content-flex">
-                <div className="what-tags">Power BI</div>
-                <div className="what-tags">QuickSight</div>
-                <div className="what-tags">SageMaker</div>
-                <div className="what-tags">XGBoost</div>
-                <div className="what-tags">Feature Pipelines</div>
-                <div className="what-tags">Python &amp; SQL</div>
+                <div className="what-tags">DaVinci Color</div>
+                <div className="what-tags">After Effects</div>
+                <div className="what-tags">Motion Titles</div>
+                <div className="what-tags">Sound Design</div>
+                <div className="what-tags">Subtitles &amp; Captions</div>
+                <div className="what-tags">4K Social Exports</div>
               </div>
               <div className="what-arrow"></div>
             </div>

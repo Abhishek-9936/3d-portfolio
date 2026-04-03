@@ -8,51 +8,50 @@ const Contact = () => {
         <h3>Contact</h3>
         <div className="contact-flex">
           <div className="contact-box">
-            <h4>Connect</h4>
+            <h4>Bookings</h4>
             <p>
               <a
-                href="https://www.linkedin.com/in/sinchanghosal"
+                href="mailto:editor@example.com"
                 target="_blank"
                 rel="noreferrer"
                 data-cursor="disable"
               >
-                LinkedIn — sinchanghosal
+                editor@example.com
               </a>
             </p>
-            <h4>Education</h4>
+            <h4>Services</h4>
             <p>
-              B.Tech – Electrical & Electronics Engineering, Vellore Institute of
-              Technology, Chennai — 2021
+              YouTube edits, shorts/reels, ads, trailers, podcasts, and social-first
+              campaign cuts.
             </p>
             <p>
-              Microsoft Certified: Power BI Data Analyst Associate · Azure Data
-              Fundamentals
+              Fast turnarounds, collaborative revisions, and delivery-ready exports.
             </p>
           </div>
           <div className="contact-box">
-            <h4>Social</h4>
+            <h4>Portfolio</h4>
             <a
-              href="https://github.com/sinchanghosal2"
+              href="https://www.behance.net/"
               target="_blank"
               rel="noreferrer"
               data-cursor="disable"
               className="contact-social"
             >
-              GitHub <MdArrowOutward />
+              Behance <MdArrowOutward />
             </a>
             <a
-              href="https://www.linkedin.com/in/sinchanghosal"
+              href="https://vimeo.com/"
               target="_blank"
               rel="noreferrer"
               data-cursor="disable"
               className="contact-social"
             >
-              LinkedIn <MdArrowOutward />
+              Vimeo <MdArrowOutward />
             </a>
           </div>
           <div className="contact-box">
             <h2>
-              Designed and Developed <br /> by <span>Sinchan Ghosal</span>
+              Crafted frame-by-frame <br /> by <span>Your Video Editor</span>
             </h2>
             <h5>
               <MdCopyright /> 2026

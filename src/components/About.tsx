@@ -6,14 +6,14 @@ const About = () => {
       <div className="about-me">
         <h3 className="title">About Me</h3>
         <p className="para">
-          I help companies build resilient data foundations and analytics experiences
-          that scale with the business. My background spans business intelligence,
-          data engineering, and ML enablement—shipping pipelines across AWS and Azure,
-          optimizing compute spend, and making data trustworthy. Currently at Amazon
-          Development Center India, I design high-volume ETL pipelines, orchestrate
-          complex Airflow workflows, and power executive decisioning through global
-          reporting. Previously at Deloitte, I led multi-market data programs and
-          dashboard rollouts across 9 regions.
+          I am a video editor focused on transforming raw footage into compelling
+          stories for brands, creators, and campaign teams. My work covers short-form
+          reels, YouTube edits, ad creatives, and documentary-style narratives with a
+          strong emphasis on pacing, rhythm, and emotional impact. I handle the full
+          post-production workflow including rough cuts, color correction, sound design,
+          motion graphics, subtitles, and final delivery across social and web formats.
+          Every project is built to hold attention, communicate clearly, and convert
+          viewers into loyal audiences.
         </p>
       </div>
     </div>

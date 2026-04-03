@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { MouseEvent, useEffect, useState } from "react";
 import { MdArrowOutward } from "react-icons/md";
 import WorkPlaceholder from "./WorkPlaceholder";
 
@@ -12,20 +12,30 @@ interface Props {
 
 const WorkImage = (props: Props) => {
   const [isVideo, setIsVideo] = useState(false);
-  const [video, setVideo] = useState("");
+  const [canHover, setCanHover] = useState(true);
   const [imgError, setImgError] = useState(false);
+  const [videoError, setVideoError] = useState(false);
 
-  const handleMouseEnter = async () => {
+  useEffect(() => {
+    setCanHover(window.matchMedia("(hover: hover)").matches);
+  }, []);
+
+  const handleMouseEnter = () => {
     if (props.video) {
       setIsVideo(true);
-      const response = await fetch(`src/assets/${props.video}`);
-      const blob = await response.blob();
-      const blobUrl = URL.createObjectURL(blob);
-      setVideo(blobUrl);
+    }
+  };
+
+  const handleClick = (e: MouseEvent<HTMLAnchorElement>) => {
+    if (!canHover && props.video && !isVideo) {
+      // On touch devices, first tap previews video; second tap opens link.
+      e.preventDefault();
+      setIsVideo(true);
     }
   };
 
   const showPlaceholder = imgError && props.placeholderIndex !== undefined;
+  const showVideo = !!props.video && !videoError && (isVideo || !canHover);
 
   return (
     <div className="work-image">
@@ -34,7 +44,9 @@ const WorkImage = (props: Props) => {
         href={props.link}
         onMouseEnter={handleMouseEnter}
         onMouseLeave={() => setIsVideo(false)}
+        onClick={handleClick}
         target="_blank"
+        rel="noreferrer"
         data-cursor={"disable"}
       >
         {props.link && (
@@ -51,7 +63,17 @@ const WorkImage = (props: Props) => {
             onError={() => setImgError(true)}
           />
         )}
-        {isVideo && <video src={video} autoPlay muted playsInline loop></video>}
+        {showVideo && props.video && (
+          <video
+            src={props.video}
+            autoPlay
+            muted
+            playsInline
+            loop
+            preload="metadata"
+            onError={() => setVideoError(true)}
+          ></video>
+        )}
       </a>
     </div>
   );
